@@ -1,0 +1,35 @@
+package com.stud;
+
+import java.io.Serializable;
+
+	public class Student implements Serializable {
+
+	    private int id;
+	    private String name;
+	    private double marks;
+
+	    public Student(int id, String name, double marks) {
+	        this.id = id;
+	        this.name = name;
+	        this.marks = marks;
+	    }
+
+	    public int getId() {
+	        return id;
+	    }
+
+	    public String getName() {
+	        return name;
+	    }
+
+	    public double getMarks() {
+	        return marks;
+	    }
+
+	    @Override
+	    public String toString() {
+	        return id + "," + name + "," + marks;
+	    }
+	}
+
+
